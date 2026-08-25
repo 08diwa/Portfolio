@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diwahar J | Enterprise Software Solutions & ASP.NET Core Developer</title>
+  <meta name="description" content="Enterprise portfolio of Diwahar J, Software Developer specializing in ASP.NET Core, PostgreSQL, and full-stack SaaS ERP system engineering.">
+  <meta name="keywords" content="Diwahar J, Software Developer, ASP.NET Core, PostgreSQL, SaaS ERP, LEDZE+, Vercel Portfolio, Vercel SaaS Layout">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css?v=1.0.1">
+</head>
+<body>
+
+  <!-- Loading Animation Overlay -->
+  <div id="saas-loader" class="saas-loader">
+    <div class="loader-brand">DIWAHAR<span>.</span>J</div>
+    <div class="loader-bar-bg">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- Decorative Dot Grid and Spotlights -->
+  <div class="dot-grid-bg"></div>
+  <div class="spotlight spotlight-1"></div>
+  <div class="spotlight spotlight-2"></div>
+  <div class="spotlight spotlight-3"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        DIWAHAR<span class="accent-dot">.</span>J
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <svg class="moon-icon" viewBox="0 0 24 24">
+            <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.38 5.38 0 0 1-4.4 2.26 5.4 5.4 0 0 1-4.14-9.5c.3-.18.6-.33.9-.44A9 9 0 0 0 12 3z"/>
+          </svg>
+          <svg class="sun-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-accent" style="padding: 0.5rem 1.25rem; font-size: 0.88rem; border-radius: var(--radius-md);">Request Demo</a>
+
+        <!-- Hamburger Toggle -->
+        <button id="mobile-toggle" class="mobile-nav-toggle" aria-label="Toggle Menu">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Hero -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content scroll-reveal">
+        <div class="hero-badge">
+          <span class="ping-dot"></span>
+          Engine Active v1.2.6
+        </div>
+        <h1 class="hero-title">Hi, I'm <span>Diwahar J</span></h1>
+        <h3 class="hero-subtitle">Software Developer crafting scalable enterprise applications with ASP.NET Core, PostgreSQL and modern web technologies.</h3>
+        <p class="hero-desc">
+          Passionate Full Stack Developer focused on building secure, high-performance, and enterprise-grade applications. Experienced in SaaS ERP systems, Payroll Management, Employee Management, and Ecommerce Solutions.
+        </p>
+
+        <div class="btn-group">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+
+        <!-- Metric badges in Hero -->
+        <div class="hero-stats-grid">
+          <div class="hero-stat-card">
+            <div class="hero-stat-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
+            </div>
+            <div class="hero-stat-info">
+              <h4>3+ Major Projects</h4>
+              <p>Enterprise Showcases</p>
+            </div>
+          </div>
+          <div class="hero-stat-card">
+            <div class="hero-stat-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            </div>
+            <div class="hero-stat-info">
+              <h4>ASP.NET Core</h4>
+              <p>Primary Tech Engine</p>
+            </div>
+          </div>
+          <div class="hero-stat-card">
+            <div class="hero-stat-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12v3c0 2.76 4.48 5 10 5s10-2.24 10-5v-3c0-5.52-4.48-10-10-10zm0 4c3.87 0 7 1.12 7 2.5S15.87 11 12 11s-7-1.12-7-2.5S8.13 6 12 6zm0 12c-3.87 0-7-1.12-7-2.5v-2.28c1.66.79 4.18 1.28 7 1.28s5.34-.49 7-1.28v2.28c0 1.38-3.13 2.5-7 2.5z"/></svg>
+            </div>
+            <div class="hero-stat-info">
+              <h4>PostgreSQL Specialist</h4>
+              <p>Optimal DBMS Querying</p>
+            </div>
+          </div>
+          <div class="hero-stat-card">
+            <div class="hero-stat-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="hero-stat-info">
+              <h4>SaaS ERP Experience</h4>
+              <p>LEDZE+ Core Contributor</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Developer Workspace Mockup -->
+      <div class="hero-illustration scroll-reveal delay-2">
+        <div class="saas-dashboard-mockup">
+          <div class="dashboard-header">
+            <div class="dashboard-controls">
+              <span class="dashboard-control dashboard-control-red"></span>
+              <span class="dashboard-control dashboard-control-yellow"></span>
+              <span class="dashboard-control dashboard-control-green"></span>
+            </div>
+            <div class="dashboard-title">saas-erp-gateway : core-monitor</div>
+            <div class="dashboard-status-pill">
+              <span class="pulse-indicator"></span>
+              Online
+            </div>
+          </div>
+          <div class="dashboard-body">
+            <!-- Widgets -->
+            <div class="dashboard-metrics-grid">
+              <div class="db-metric-widget">
+                <span class="db-metric-label">API Health</span>
+                <span class="db-metric-value">99.98%</span>
+              </div>
+              <div class="db-metric-widget">
+                <span class="db-metric-label">DB Latency</span>
+                <span class="db-metric-value color-blue">4.2ms</span>
+              </div>
+              <div class="db-metric-widget">
+                <span class="db-metric-label">Server Load</span>
+                <span class="db-metric-value color-red">12.5%</span>
+              </div>
+            </div>
+            <!-- Log Console -->
+            <div class="db-console-panel">
+              <div class="db-console-header">
+                <span class="db-console-title">POSTGRESQL TRANSACTION ANALYZER</span>
+                <span class="db-console-action">Clear logs</span>
+              </div>
+              <div id="console-lines">
+                <!-- Appended dynamically by main.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: About (Solution Cards) -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Value Proposition</span>
+        <h2 class="section-title">Building Software That Solves Real Business Problems</h2>
+        <p class="section-subtitle">A backend-focused software developer applying structural MVC designs to automate corporate operations.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Solution 1: ERP Workflows -->
+        <div class="saas-card about-card scroll-reveal delay-1">
+          <div class="about-card-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v-2H7v-2h7V9H7V7h7V5h5v12h-5z"/></svg>
+          </div>
+          <h3 class="about-card-title">Enterprise Workflows</h3>
+          <p class="about-card-desc">
+            Currently contributing to LEDZE+, a multi-tenant SaaS ERP platform, developing backend transaction logic, inventory controls, and payroll engines using ASP.NET MVC architecture.
+          </p>
+        </div>
+
+        <!-- Solution 2: Full-Stack Web scaling -->
+        <div class="saas-card about-card scroll-reveal delay-2">
+          <div class="about-card-icon-box icon-blue">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4zm5 5h-4V9h4v9z"/></svg>
+          </div>
+          <h3 class="about-card-title">Full Stack Architectures</h3>
+          <p class="about-card-desc">
+            Equipped to deliver complete features, from responsive frontends using HTML5, CSS3, and JavaScript frameworks to robust, secure APIs using JWT authentication guards.
+          </p>
+        </div>
+
+        <!-- Solution 3: High Performance DB -->
+        <div class="saas-card about-card scroll-reveal delay-3">
+          <div class="about-card-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12v3c0 2.76 4.48 5 10 5s10-2.24 10-5v-3c0-5.52-4.48-10-10-10zm0 4c3.87 0 7 1.12 7 2.5S15.87 11 12 11s-7-1.12-7-2.5S8.13 6 12 6zm0 12c-3.87 0-7-1.12-7-2.5v-2.28c1.66.79 4.18 1.28 7 1.28s5.34-.49 7-1.28v2.28c0 1.38-3.13 2.5-7 2.5z"/></svg>
+          </div>
+          <h3 class="about-card-title">Database Reliability</h3>
+          <p class="about-card-desc">
+            Specializing in PostgreSQL schema models, transaction safety guidelines, foreign key indexes, and writing optimized SQL query blocks that scale under high read-write volumes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Tech Stack (Integrations Connectors) -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Integrations Directory</span>
+        <h2 class="section-title">Technologies I Work With</h2>
+        <p class="section-subtitle">My technology connector stack mapped by environment layers and database backings.</p>
+      </div>
+
+      <div class="tech-container scroll-reveal delay-1">
+        <!-- Tabs -->
+        <ul class="tech-tabs">
+          <li class="tech-tab active" data-tab="backend">Backend Engines</li>
+          <li class="tech-tab" data-tab="frontend">Frontend & Styling</li>
+          <li class="tech-tab" data-tab="database">Databases</li>
+          <li class="tech-tab" data-tab="tools">Developer Tooling</li>
+        </ul>
+
+        <!-- Grids Panels -->
+        <div class="tech-grids-wrapper">
+          <!-- Backend (Default Active) -->
+          <div id="tech-backend" class="tech-grid-panel active">
+            <!-- Connector Card -->
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">ASP.NET Core MVC</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="90"></div></div>
+                  <span class="connector-level-txt">90%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">ASP.NET Web API</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="88"></div></div>
+                  <span class="connector-level-txt">88%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 22c5.52 0 10-4.48 10-10S17.52 2 12 2 2 6.48 2 12s4.48 10 10 10zM7.5 12c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5zm6.5 0c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">Node.js</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="70"></div></div>
+                  <span class="connector-level-txt">70%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">Java & Python</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="65"></div></div>
+                  <span class="connector-level-txt">65%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div id="tech-frontend" class="tech-grid-panel">
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm4.3 14.3c-.39.39-1.03.39-1.42 0L12 13.42l-2.88 2.88c-.39.39-1.03.39-1.42 0-.39-.39-.39-1.03 0-1.42L10.59 12 7.7 9.12c-.39-.39-.39-1.03 0-1.42.39-.39 1.03-.39 1.42 0L12 10.59l2.88-2.88c.39-.39 1.03-.39 1.42 0 .39.39.39 1.03 0 1.42L13.41 12l2.88 2.88c.39.39.39 1.03 0 1.42z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">HTML5 / CSS3 / JavaScript</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="85"></div></div>
+                  <span class="connector-level-txt">85%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 22c5.52 0 10-4.48 10-10S17.52 2 12 2 2 6.48 2 12s4.48 10 10 10zm-1-17h2v10h-2V5zm0 12h2v2h-2v-2z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">React & Angular</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="65"></div></div>
+                  <span class="connector-level-txt">65%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 3.99L19.53 19H4.47L12 5.99z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">Bootstrap & Tailwind CSS</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="80"></div></div>
+                  <span class="connector-level-txt">80%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div id="tech-database" class="tech-grid-panel">
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12v3c0 2.76 4.48 5 10 5s10-2.24 10-5v-3c0-5.52-4.48-10-10-10zm0 4c3.87 0 7 1.12 7 2.5S15.87 11 12 11s-7-1.12-7-2.5S8.13 6 12 6z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">PostgreSQL</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="88"></div></div>
+                  <span class="connector-level-txt">88%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12v3c0 2.76 4.48 5 10 5s10-2.24 10-5v-3c0-5.52-4.48-10-10-10zm0 4c3.87 0 7 1.12 7 2.5S15.87 11 12 11s-7-1.12-7-2.5S8.13 6 12 6z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">Oracle Database</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="70"></div></div>
+                  <span class="connector-level-txt">70%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div id="tech-tools" class="tech-grid-panel">
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">GitHub</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="85"></div></div>
+                  <span class="connector-level-txt">85%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M22 2H2v20h20V2zM12 17.5L6.5 12H10V7h4v5h3.5L12 17.5z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">Swagger & Postman</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="88"></div></div>
+                  <span class="connector-level-txt">88%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">Docker</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="60"></div></div>
+                  <span class="connector-level-txt">60%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="connector-card">
+              <div class="connector-icon-box">
+                <svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.3C.5 6.7.9 9.8 2.9 11.8c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.5z"/></svg>
+              </div>
+              <div class="connector-info">
+                <div class="connector-name">Visual Studio / VS Code</div>
+                <div class="connector-level-container">
+                  <div class="connector-progress-bg"><div class="connector-progress-bar" data-progress="90"></div></div>
+                  <span class="connector-level-txt">90%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Featured Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Product Portfolio</span>
+        <h2 class="section-title">Featured Solutions</h2>
+        <p class="section-subtitle">A collection of secure web platforms and calculation engines developed for business operations.</p>
+      </div>
+
+      <div class="projects-list">
+        <!-- Project 1: E-ShopKart -->
+        <div class="project-product-card scroll-reveal delay-1">
+          <!-- Visual dashboard mockup -->
+          <div class="project-product-visual-container">
+            <div class="project-mock-window">
+              <div class="mock-window-header">
+                <svg viewBox="0 0 24 24" style="width:12px; height:12px; fill:currentColor;"><circle cx="12" cy="12" r="10"/></svg>
+                e-shopkart-analytics // live
+              </div>
+              <div class="mock-window-body">
+                <div class="mock-eshop-grid">
+                  <div class="mock-cart-box">
+                    <span style="color:#64748b; font-size:0.65rem;">ACTIVE SHOPPING CART STATE</span>
+                    <div class="mock-cart-item">
+                      <span>1. Core .NET Core Core SDK</span>
+                      <span style="color:#10b981;">In Cart</span>
+                    </div>
+                    <div class="mock-cart-item">
+                      <span>2. Relational Postgres Pack</span>
+                      <span style="color:#10b981;">In Cart</span>
+                    </div>
+                  </div>
+                  <div style="display:flex; flex-direction:column; justify-content:center; align-items:center; border:1px solid rgba(255,255,255,0.05); border-radius:6px; padding:0.5rem; text-align:center;">
+                    <span style="font-size:0.6rem; color:#64748b;">JWT AUTH STATE</span>
+                    <span style="color:#38bdf8; font-weight:bold; font-size:0.8rem; margin-top:0.25rem;">SECURED</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-product-info">
+            <h3 class="project-product-title">E-ShopKart Ecommerce Platform</h3>
+            <p class="project-product-desc">
+              A complete ecommerce solution developed using ASP.NET Core MVC and PostgreSQL featuring product catalog management, authentication, shopping cart, wishlist, checkout workflow, and admin dashboard.
+            </p>
+            
+            <div class="project-product-features">
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                JWT Authentication
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Product Management
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Shopping Cart
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Wishlist
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Checkout System
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Admin Dashboard
+              </div>
+            </div>
+
+            <div class="project-product-tech">
+              <span class="badge badge-tech">ASP.NET Core MVC</span>
+              <span class="badge badge-tech">PostgreSQL</span>
+              <span class="badge badge-tech">JavaScript</span>
+              <span class="badge badge-tech">Bootstrap</span>
+            </div>
+
+            <!-- Accordion Details Button -->
+            <button class="details-toggle-btn" data-details-id="details-eshop">
+              View Details
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </button>
+
+            <!-- Collapsible Panel -->
+            <div id="details-eshop" class="details-panel">
+              <h5>Platform Architecture</h5>
+              <ul>
+                <li><strong>Secured APIs:</strong> Implements JSON Web Token cookie authentication guards.</li>
+                <li><strong>Session Pipeline:</strong> Dynamic cart status stored in-memory, updating relational databases on checkout confirmation.</li>
+                <li><strong>Administration Grid:</strong> Secure dashboard modules tracking sales matrices, inventories, and client order reports.</li>
+              </ul>
+            </div>
+
+            <div class="btn-group">
+              <a href="#" class="btn btn-primary">Live Demo</a>
+              <a href="https://github.com/08diwa" target="_blank" class="btn btn-outline">
+                <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                GitHub Connect
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Payroll System -->
+        <div class="project-product-card scroll-reveal delay-2">
+          <div class="project-product-visual-container">
+            <div class="project-mock-window">
+              <div class="mock-window-header">
+                <svg viewBox="0 0 24 24" style="width:12px; height:12px; fill:currentColor;"><circle cx="12" cy="12" r="10"/></svg>
+                payroll-calculation-engine // active
+              </div>
+              <div class="mock-window-body">
+                <div style="margin-bottom:0.75rem; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:0.25rem;">
+                  <span style="color:#64748b; font-size:0.65rem;">MONTHLY SALARY DISPATCH FREQUENCY</span>
+                </div>
+                <div class="mock-bar-chart">
+                  <div class="mock-bar" style="height: 40px;"></div>
+                  <div class="mock-bar" style="height: 55px;"></div>
+                  <div class="mock-bar" style="height: 35px;"></div>
+                  <div class="mock-bar" style="height: 75px;"></div>
+                  <div class="mock-bar" style="height: 60px;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-product-info">
+            <h3 class="project-product-title">Payroll Management System</h3>
+            <p class="project-product-desc">
+              Enterprise payroll software designed to automate salary processing, employee payroll generation, attendance integration, and payroll reporting workflows.
+            </p>
+            
+            <div class="project-product-features">
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Salary Processing
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Attendance Tracking
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Payroll Reports
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Department Management
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Employee Records
+              </div>
+            </div>
+
+            <div class="project-product-tech">
+              <span class="badge badge-tech">ASP.NET Core</span>
+              <span class="badge badge-tech">PostgreSQL</span>
+              <span class="badge badge-tech">JavaScript</span>
+            </div>
+
+            <!-- Accordion Details Button -->
+            <button class="details-toggle-btn" data-details-id="details-payroll">
+              View Details
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </button>
+
+            <!-- Collapsible Panel -->
+            <div id="details-payroll" class="details-panel">
+              <h5>System Implementation</h5>
+              <ul>
+                <li><strong>Dynamic Calculations:</strong> Configured allowance tracking matrices, deduction engines, and compliance rules.</li>
+                <li><strong>Time Sheets:</strong> Dynamic integration of staff check-in databases to automate unpaid/paid leave salary reductions.</li>
+                <li><strong>Auditing:</strong> Aggregates operational division data tables to compile tax reports and payslip worksheets.</li>
+              </ul>
+            </div>
+
+            <div class="btn-group">
+              <a href="#" class="btn btn-primary">Live Demo</a>
+              <a href="https://github.com/08diwa" target="_blank" class="btn btn-outline">
+                <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                GitHub Connect
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Employee Management -->
+        <div class="project-product-card scroll-reveal delay-3">
+          <div class="project-product-visual-container">
+            <div class="project-mock-window">
+              <div class="mock-window-header">
+                <svg viewBox="0 0 24 24" style="width:12px; height:12px; fill:currentColor;"><circle cx="12" cy="12" r="10"/></svg>
+                employee-management-db // status
+              </div>
+              <div class="mock-window-body">
+                <div style="background-color:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); padding:0.6rem; border-radius:6px;">
+                  <span style="color:#64748b;">ACTIVE RECORDS:</span> <span style="color:#f8fafc; font-weight:bold;">1,492 Employees</span>
+                  <div style="display:flex; justify-content:space-between; margin-top:0.4rem; font-size:0.65rem;">
+                    <span>Engineering: 42%</span>
+                    <span>Sales: 35%</span>
+                    <span>HR: 23%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-product-info">
+            <h3 class="project-product-title">Employee Management System</h3>
+            <p class="project-product-desc">
+              Centralized employee administration system for managing employee records, departments, attendance, and organizational operations.
+            </p>
+            
+            <div class="project-product-features">
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Employee Management
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Department Management
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Attendance Monitoring
+              </div>
+              <div class="project-product-feature">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Reports
+              </div>
+            </div>
+
+            <div class="project-product-tech">
+              <span class="badge badge-tech">ASP.NET Core MVC</span>
+              <span class="badge badge-tech">PostgreSQL</span>
+            </div>
+
+            <!-- Accordion Details Button -->
+            <button class="details-toggle-btn" data-details-id="details-employee">
+              View Details
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+            </button>
+
+            <!-- Collapsible Panel -->
+            <div id="details-employee" class="details-panel">
+              <h5>Database Structures</h5>
+              <ul>
+                <li><strong>Organizational Charts:</strong> Parent/child relational design tables representing staff division structure lines.</li>
+                <li><strong>Metrics Log:</strong> Daily checkout tables cataloging attendance ratios and aggregating compliance rates.</li>
+              </ul>
+            </div>
+
+            <div class="btn-group">
+              <a href="#" class="btn btn-primary">Live Demo</a>
+              <a href="https://github.com/08diwa" target="_blank" class="btn btn-outline">
+                <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                GitHub Connect
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Experience Showcase (Deployment cards) -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Deployments History</span>
+        <h2 class="section-title">Professional Milestones</h2>
+        <p class="section-subtitle">System deployments, software building, and career roles in corporate enterprise environments.</p>
+      </div>
+
+      <div class="experience-grid">
+        <!-- Milestone 1 -->
+        <div class="saas-card company-card scroll-reveal delay-1">
+          <div class="company-card-header">
+            <div class="company-meta">
+              <h3>NavaNala Technologies Pvt Ltd</h3>
+              <div class="company-role">Software Developer</div>
+            </div>
+            <span class="company-status-badge active-badge">Present</span>
+          </div>
+          <p class="company-desc">
+            Contributing developer on LEDZE+, an enterprise multi-tenant SaaS ERP portal. Working on C# backend business services, building relational database triggers, query tuning under PostgreSQL, designing secure REST API structures, and maintaining production-ready software features.
+          </p>
+        </div>
+
+        <!-- Milestone 2 -->
+        <div class="saas-card company-card scroll-reveal delay-2">
+          <div class="company-card-header">
+            <div class="company-meta">
+              <h3>Arpina Software Solution Pvt Ltd</h3>
+              <div class="company-role">Engineering Trainee</div>
+            </div>
+            <span class="company-status-badge">Completed</span>
+          </div>
+          <p class="company-desc">
+            Participated in gathering client project scopes, mapping business operation requirements, handling invoice documentation support, managing customer support correspondence, and executing workflow diagnostics.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Certifications -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Audited Credentials</span>
+        <h2 class="section-title">Certifications & Security Seals</h2>
+        <p class="section-subtitle">Standardized certification compliance validating technical and coding competence.</p>
+      </div>
+
+      <div class="certifications-grid">
+        <!-- Cert 1 -->
+        <div class="saas-card cert-premium-card scroll-reveal delay-1">
+          <div class="cert-seal-wrapper">
+            <div class="cert-seal-inner">
+              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+              <span class="cert-seal-txt">Passed</span>
+            </div>
+          </div>
+          <div class="cert-premium-info">
+            <h3>Associate Python Developer</h3>
+            <p>Authorized and issued by the Python Institute. Validates core algorithm logic designs and backend script structures.</p>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="saas-card cert-premium-card scroll-reveal delay-2">
+          <div class="cert-seal-wrapper">
+            <div class="cert-seal-inner">
+              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+              <span class="cert-seal-txt">Passed</span>
+            </div>
+          </div>
+          <div class="cert-premium-info">
+            <h3>HTML & CSS Specialist</h3>
+            <p>Completed intensive training camp covering responsive page grids, accessibility compliance, and layout typography rules.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Contact (Request Demo) -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Request Demo</span>
+        <h2 class="section-title">Let's Build Something Amazing</h2>
+        <p class="section-subtitle">Reach out to request custom software architectures or discuss engineering positions.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Directory Card -->
+        <div class="contact-info-panel scroll-reveal delay-1">
+          <div class="contact-directory-card">
+            <div class="contact-directory-icon-box">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div class="contact-directory-meta">
+              <h4>Headquarters</h4>
+              <p>Coimbatore, Tamil Nadu, India</p>
+            </div>
+          </div>
+
+          <div class="contact-directory-card">
+            <div class="contact-directory-icon-box">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div class="contact-directory-meta">
+              <h4>Direct Email</h4>
+              <p><a href="mailto:diwaharsj08@gmail.com">diwaharsj08@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-directory-card">
+            <div class="contact-directory-icon-box">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div class="contact-directory-meta">
+              <h4>Hotline</h4>
+              <p><a href="tel:9360368050">9360368050</a></p>
+            </div>
+          </div>
+
+          <div class="contact-directory-socials">
+            <h4>Recruiter Channels</h4>
+            <div class="contact-social-buttons">
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/diwahar-jaganathan-54012b298" target="_blank" class="contact-social-btn linkedin" aria-label="LinkedIn Profile">
+                <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              </a>
+              <!-- GitHub -->
+              <a href="https://github.com/08diwa" target="_blank" class="contact-social-btn github" aria-label="GitHub Profile">
+                <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              </a>
+              <!-- Direct Email button -->
+              <a href="mailto:diwaharsj08@gmail.com" class="contact-social-btn email" aria-label="Mail Direct Link">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Card (Request Demo format) -->
+        <div class="saas-card contact-demo-form-card scroll-reveal delay-2">
+          <form id="saas-demo-form" action="#" method="POST" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="form-name">Sender Identity</label>
+              <input class="form-control" type="text" id="form-name" placeholder="E.g., Recruiter / Manager" required>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="form-email">Corporate Email</label>
+              <input class="form-control" type="email" id="form-email" placeholder="E.g., name@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="form-subject">Subject Scope</label>
+              <input class="form-control" type="text" id="form-subject" placeholder="E.g., SaaS Project / Full-time Role" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="form-message">System inquiry / Message</label>
+              <textarea class="form-control" id="form-message" placeholder="Describe the enterprise role scope..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent form-submit-btn">Request Connection Demo</button>
+            <div id="form-status" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-branding">
+        <div class="footer-logo">DIWAHAR<span>.</span>J</div>
+        <div class="footer-tagline">Software Developer | ASP.NET Core Developer</div>
+      </div>
+      <div class="footer-copyright">
+        Diwahar J &copy; 2026. Made with Premium SaaS Architecture layouts.
+      </div>
+      <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top" style="display: none;">
+        <svg viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8z"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js?v=1.0.1"></script>
+</body>
+</html>
